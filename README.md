@@ -84,23 +84,7 @@ sql-pipeline/
 ├── README.md
 ├── requirements.txt
 ├── northwind.sqlite                  # source database
-├── northwind_analysis.ipynb          # all 5 queries, results and charts
-├── q1_top_customers.sql
-├── q1_top_customers.py
-├── q1_top_customers_chart.py
-├── q1_top_customers.png
-├── q2_monthly_sales.sql
-├── q2_monthly_sales.py
-├── q2_monthly_sales_chart.py
-├── q2_monthly_sales.png
-├── q3_best_products.sql
-├── q3_best_products.py
-├── q3_best_products_chart.py
-├── q3_best_products.png
-├── q4_employee_sales.sql
-├── q4_employee_sales.py
-├── q5_shipper_performance.sql
-└── q5_shipper_performance.py
+└── northwind_analysis.ipynb          # all 5 queries, results and charts
 ```
 
 ## How to Run
@@ -109,17 +93,7 @@ sql-pipeline/
 pip install -r requirements.txt
 ```
 
-**Option 1: notebook (recommended).** Run `jupyter notebook`, open `northwind_analysis.ipynb` and run all cells. It runs the five queries and saves the three charts next to the notebook.
-
-**Option 2: scripts.**
-
-```bash
-# print the result table for a query
-python q1_top_customers.py
-
-# build the chart (queries 1-3)
-python q1_top_customers_chart.py
-```
+Notebook (recommended).** Run `jupyter notebook`, open `northwind_analysis.ipynb` and run all cells. It runs the five queries and saves the three charts next to the notebook.
 
 The scripts find `northwind.sqlite` relative to their own location, so you can run them from any folder. The notebook expects `northwind.sqlite` in the same folder as the notebook.
 
